@@ -25,7 +25,7 @@ AI エージェントに Web ページや EC 商品ページをそのまま渡�
 cargo install --git https://github.com/emirflux/slimdom
 
 # 単一 URL を圧縮抽出
-slimdom extract --url https://example.com
+slimdom parse https://books.toscrape.com/ --stats
 
 # stdio MCP サーバーとして起動
 slimdom mcp
